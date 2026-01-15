@@ -1,0 +1,949 @@
+/* ==================
+   Root Theme Colors 
+   ================== */
+
+:root {
+  --primary-clr: #cf0f0f;
+  --secondary-clr: #fbefef;
+  --trio1-clr: #feba17;
+  --trio2-clr: #f9dfdf;
+  --trio3-clr: #f79a19;
+  --trio4-clr: #fcf6d9;
+  --trio5-clr: #bb8ed0;
+  --red: #ff0000;
+  --green: rgb(9, 138, 89);
+  --black: #000000;
+}
+/* Font System */
+@font-face {
+  font-family: aeonik;
+  font-weight: 200;
+  src: url(./Fonts/AeonikTRIAL-Light.otf);
+}
+
+@font-face {
+  font-family: aeonik;
+  font-weight: 500;
+  src: url(./Fonts/fonnts.com-Aeonik-Regular.ttf);
+}
+@font-face {
+  font-family: aeonik;
+  font-weight: 700;
+  src: url(./Fonts/fonnts.com-Aeonik-Bold.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  font-family: aeonik;
+  color: var(--primary-clr);
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+#main {
+  width: 100%;
+  height: 100%;
+  background-color: var(--secondary-clr);
+}
+
+/* ================================
+   Main Navigation Bar
+   ================================ */
+nav {
+  position: fixed;
+  top: 0;
+  z-index: 99;
+  width: 100%;
+  padding: 7px 50px;
+}
+.nav-in {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+}
+
+.navdetails {
+  display: flex;
+  flex-direction: row;
+  padding: 15px 0;
+  gap: 40px;
+}
+.navdetails a {
+  margin-top: 7px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.nav-in h2 {
+  font-size: 25px;
+  font-weight: 700;
+  cursor: pointer;
+  background-color: var(--primary-clr);
+  color: var(--secondary-clr);
+  padding: 7px 15px;
+  border-radius: 5px 25px 5px 25px;
+}
+/* ================================
+   Weather - Sections
+   ================================ */
+
+section.allElems {
+  height: 100%;
+  width: 100%;
+  padding: 40px;
+  overflow: auto;
+  position: absolute;
+}
+.allElems header {
+  width: 100%;
+  background-image: url("./Images/sunnycld.jpg");
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 20px;
+  margin-top: 30px;
+  border-radius: 10px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  padding: 45px 40px;
+}
+
+header .header1 h1 {
+  font-size: 50px;
+  font-weight: 700;
+  color: var(--secondary-clr);
+  margin-bottom: 60px;
+}
+header .header2 h2 {
+  font-size: 30px;
+  color: var(--secondary-clr);
+  font-weight: 500;
+}
+header .header1 h4 {
+  font-size: 30px;
+  color: var(--secondary-clr);
+  font-weight: 500;
+}
+header .header1 h2 {
+  color: var(--secondary-clr);
+  font-size: 60px;
+  font-weight: 500;
+}
+header .header2 h2 {
+  color: var(--secondary-clr);
+  font-weight: 500;
+  margin-top: -10px;
+  margin-bottom: 45px;
+  font-size: 30px;
+}
+header .header2 h3 {
+  color: var(--secondary-clr);
+  font-size: 15px;
+  font-weight: 500;
+  opacity: 0.8;
+}
+header .header2 h4 {
+  color: var(--secondary-clr);
+}
+
+/* ================================
+   Full Page Element Sections
+   ================================ */
+
+.allElems .allFeatures {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  gap: 48px;
+  padding: 0 15px;
+}
+
+.elem {
+  height: 270px;
+  width: 240px;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  transition: all ease 0.2s;
+  cursor: pointer;
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.2);
+  -webkit-box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.2);
+  -webkit-transition: all ease 0.2s;
+  -o-transition: all ease 0.2s;
+}
+.elem img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  -o-object-fit: cover;
+}
+.elem h2 {
+  position: absolute;
+  bottom: 4%;
+  font-weight: 500;
+  font-size: 25px;
+  right: 5%;
+}
+.elem:active {
+  scale: 0.97;
+}
+
+.fullElem {
+  height: 100%;
+  width: 100%;
+  background-color: var(--secondary-clr);
+  padding: 40px;
+  display: none;
+  position: absolute;
+  top: 0;
+  z-index: 999;
+}
+/* ================================
+   Close - button
+   ================================ */
+
+.back {
+  position: absolute;
+  right: 5%;
+  padding: 8px 13px;
+  font-size: 20px;
+  background-color: var(--primary-clr);
+  color: var(--secondary-clr);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.back:active {
+  scale: 0.97;
+}
+/* ================================
+   Home - page theme button
+   ================================ */
+
+.theme {
+  background-color: var(--primary-clr);
+  padding: 8px 11px;
+  border-radius: 5px;
+  -webkit-transition: all ease 0.2s;
+  -o-transition: all ease 0.2s;
+  transition: all ease 0.2s;
+  cursor: pointer;
+}
+.theme h4 {
+  color: var(--secondary-clr);
+  font-weight: 700;
+  font-size: 15px;
+  pointer-events: none;
+}
+.theme h1 {
+  padding-top: 50%;
+  color: var(--secondary-clr);
+  font-weight: 700;
+  font-size: 15px;
+  pointer-events: none;
+}
+.theme:active {
+  scale: 0.96;
+}
+.mode {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .allElems .allFeatures {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+  }
+
+  .elem {
+    width: 180px;
+    height: 210px;
+  }
+  .navdetails a {
+    display: none;
+  }
+  .nav-in h2 {
+    font-size: 15px;
+  }
+  .header2 {
+    display: none;
+  }
+  .theme {
+    display: none;
+  }
+  .mode {
+    display: block;
+    font-size: 33px;
+    padding-left: 10px;
+  }
+  #main {
+    height: 110%;
+  }
+  .elem {
+    height: 350px;
+    width: 300px;
+  }
+  nav {
+    background-color: var(--secondary-clr);
+  }
+}
+
+/* ================================
+   Task Management – To-Do List
+   ================================ */
+
+.todo-list-fullpage h2 {
+  font-size: 50px;
+}
+
+.todo-list-fullpage .todo-container {
+  height: 80%;
+  width: 100%;
+  margin-top: 30px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+}
+
+.todo-list-fullpage .todo-container .addTask {
+  width: 33%;
+  background-color: var(--trio2-clr);
+  height: 100%;
+  border-radius: 20px;
+}
+
+.todo-list-fullpage .todo-container .addTask form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  padding: 30px;
+}
+
+.todo-container .addTask form #task-input {
+  width: 100%;
+  padding: 12px 22px;
+  border-radius: 5px;
+  border: none;
+  font-size: 20px;
+  margin-bottom: 15px;
+  background-color: var(--secondary-clr);
+  color: var(--primary-clr);
+  outline: none;
+  font-weight: 500;
+}
+
+.todo-container .addTask form textarea {
+  padding: 12px 22px;
+  width: 100%;
+  font-size: 20px;
+  background-color: var(--secondary-clr);
+  color: var(--primary-clr);
+  border-radius: 5px;
+  font-weight: 500;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+}
+.todo-container .addTask form button {
+  padding: 12px 22px;
+  width: 100%;
+  border-radius: 5px;
+  border: none;
+  font-size: 26px;
+  background-color: var(--trio1-clr);
+  color: var(--secondary-clr);
+  font-weight: 700;
+  cursor: pointer;
+  outline: none;
+  margin-top: 5px;
+  -webkit-transition: all ease 0.3s;
+  -o-transition: all ease 0.3s;
+  transition: all ease 0.3s;
+}
+.todo-container .addTask form button:active {
+  scale: 0.96;
+}
+.todo-list-fullpage .todo-container .allTask {
+  width: 65%;
+  background-color: var(--trio2-clr);
+  height: 100%;
+  border-radius: 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  padding: 30px;
+  overflow: auto;
+}
+
+.task {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  width: 100%;
+  background-color: var(--secondary-clr);
+  padding: 18px 27px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.task h5 {
+  color: var(--primary-clr);
+  font-size: 30px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.task h5 span {
+  background-color: var(--red);
+  color: var(--secondary-clr);
+  padding: 4px 8px;
+  border-radius: 50px;
+  font-size: 11px;
+}
+.task h5 span.true {
+  opacity: 1;
+}
+.task h5 span.false {
+  opacity: 0;
+}
+
+.task button {
+  padding: 12px 27px;
+  background-color: var(--green);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: var(--secondary-clr);
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.task button:active {
+  scale: 0.96;
+}
+.mark-imp {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  justify-content: flex-start;
+  gap: 30px;
+  padding: 10px 10px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+.mark-imp input {
+  scale: 1.7;
+}
+.mark-imp label {
+  color: var(--red);
+  font-size: 18px;
+}
+@media (max-width: 480px) {
+  .todo-list-fullpage h2 {
+    font-size: 34px;
+  }
+  .todo-list-fullpage {
+    height: 180vh;
+  }
+  .todo-list-fullpage .todo-container {
+    flex-direction: column;
+    height: 150vh;
+  }
+  .todo-list-fullpage .todo-container .addTask {
+    width: 100%;
+    height: 38%;
+  }
+
+  .todo-list-fullpage .todo-container .allTask {
+    margin-top: 600px;
+    width: 82%;
+    position: absolute;
+    height: 50%;
+  }
+  .task {
+    padding-right: 8px;
+  }
+  .task h5 {
+    font-size: 25px;
+    width: 80%;
+  }
+  .task h5 span {
+    font-size: 9px;
+    padding: 2px 4px;
+  }
+  .task button {
+    font-size: 14px;
+    padding: 6px 10px;
+    position: absolute;
+    right: 35px;
+  }
+}
+
+/* ================================
+   Daily Planner – Time Planning
+   ================================ */
+
+.daily-planner-fullpage .day-planner {
+  background-color: var(--trio2-clr);
+  height: 85%;
+  margin-top: 40px;
+  width: 100%;
+  border-radius: 10px;
+  padding: 30px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  overflow: auto;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+}
+.daily-planner-fullpage h2 {
+  font-size: 50px;
+}
+.daily-planner-fullpage .day-planner .day-planner-time {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  position: relative;
+  width: 49%;
+  margin-bottom: 15px;
+}
+
+.day-planner .day-planner-time p {
+  position: absolute;
+  top: 12%;
+  left: 2%;
+  color: var(--black);
+  font-size: 16px;
+}
+.day-planner .day-planner-time input {
+  width: 100%;
+  padding-top: 34px;
+  font-size: 35px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  background-color: var(--trio4-clr);
+  padding: 20px 45px;
+  color: var(--black);
+}
+@media (max-width: 480px) {
+  .daily-planner-fullpage h2 {
+    font-size: 34px;
+    width: 75%;
+  }
+  .daily-planner-fullpage .day-planner .day-planner-time {
+    width: 100%;
+  }
+  .day-planner .day-planner-time input {
+    font-size: 25px;
+  }
+  #f1 {
+    display: none;
+  }
+  footer {
+    /* top: 96%; */
+    display: flex;
+  }
+}
+/* ================================
+   Motivational – Daily Quotes
+   ================================ */
+
+.motivation-fullPage-container {
+  height: 100%;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+.motivational-fullpage .motivation-container {
+  height: 600px;
+  width: 80%;
+  border-radius: 50px;
+  position: relative;
+}
+.motivational-fullpage .motivation-container::after {
+  content: "";
+  height: 100%;
+  width: 89%;
+  position: absolute;
+  background-color: var(--trio3-clr);
+  border-radius: 10px;
+  scale: 1.15;
+  -webkit-filter: blur(150px);
+  filter: blur(150px);
+  z-index: 8;
+}
+.motivational-fullpage .motivation-container .motivation-wrapper {
+  z-index: 10;
+  position: absolute;
+  width: 100%;
+  background-color: var(--trio1-clr);
+  padding: 20px;
+  border-radius: 30px;
+  border: 6px solid var(--trio3-clr);
+}
+.motivation-1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  justify-content: flex-start;
+}
+
+.motivation-1 h2 {
+  background-color: var(--primary-clr);
+  color: var(--secondary-clr);
+  padding: 30px;
+  border-radius: 20px;
+  font-size: 40px;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  font-weight: 500;
+  text-align: right;
+}
+.motivation-2 {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  padding: 30px;
+}
+.motivation-2 h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: var(--secondary-clr);
+}
+.motivation-3 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  justify-content: flex-end;
+}
+
+.motivation-3 h2 {
+  font-size: 40px;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  font-weight: 500;
+  text-align: right;
+  color: var(--secondary-clr);
+}
+
+.motivational-fullpage .motivation-container .motivation-wrapper img {
+  position: absolute;
+  right: 5%;
+  opacity: 0.2;
+  top: 5%;
+  height: 120px;
+}
+@media (max-width: 480px) {
+  .motivational-fullpage .motivation-container {
+    width: 100%;
+  }
+
+  .motivational-fullpage .motivation-container .motivation-wrapper img {
+    height: 80px;
+    right: 2%;
+    top: 3%;
+    width: 18%;
+  }
+  .motivation-1 h2 {
+    font-size: 28px;
+    padding: 20px;
+  }
+  .motivation-2 h1 {
+    font-size: 40px;
+  }
+  .motivation-3 h2 {
+    font-size: 28px;
+  }
+}
+
+/* ================================
+   Productivity Mode – Pomodoro Timer
+   ================================ */
+
+.pomodoro-fullpage h2 {
+  font-size: 50px;
+}
+.pomodoro-fullpage .pomo-timer {
+  -webkit-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  text-align: center;
+}
+.pomo-timer h1 {
+  font-size: 150px;
+}
+
+.pomo-timer button {
+  background-color: var(--trio2-clr);
+  padding: 12px 38px;
+  font-size: 30px;
+  margin: 10px;
+  border-radius: 5px;
+  border: none;
+  -webkit-box-shadow: 7px 7px 0px var(--black);
+  box-shadow: 7px 7px 0px var(--black);
+  cursor: pointer;
+  -webkit-transition: all ease 0.1s;
+  transition: all ease 0.1s;
+  -o-transition: all ease 0.1s;
+  font-weight: 700;
+}
+
+.pomo-timer button:active {
+  -webkit-box-shadow: 0px 0px 0px var(--black);
+  box-shadow: 0px 0px 0px var(--black);
+}
+
+.pomodoro-fullpage .session {
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  -webkit-transform: translate(-50%, 0);
+  -ms-transform: translate(-50%, 0);
+  transform: translate(-50%, 0);
+  font-size: 30px;
+  border-radius: 5px;
+  background-color: var(--trio5-clr);
+  color: var(--secondary-clr);
+  padding: 10px 25px;
+}
+@media (max-width: 480px) {
+  .pomodoro-fullpage h2 {
+    font-size: 34px;
+    width: 70%;
+  }
+  .pomo-timer h1 {
+    font-size: 130px;
+  }
+  .pomo-timer button {
+    font-size: 20px;
+    padding: 8px 25px;
+  }
+  .pomodoro-fullpage .session {
+    font-size: 25px;
+    padding: 8px 17px;
+  }
+}
+/* ================================
+   Goal Goals – Daily Priorities
+   ================================ */
+
+.daily-goals-fullpage {
+  gap: 15px;
+  margin-bottom: 25px;
+  /* background-color: red; */
+  height: 100%;
+}
+.daily-goals-fullpage h1 {
+  font-size: 50px;
+}
+.daily-goal-container {
+  right: 50%;
+  width: 100%;
+}
+.daily-goal-container input {
+  width: 60%;
+  padding: 15px 15px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  margin-top: 50px;
+}
+
+.daily-goal-container button {
+  padding: 15px 15px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  background-color: var(--primary-clr);
+  color: var(--secondary-clr);
+  border-radius: 10px;
+  margin-left: 10px;
+  font-weight: 500;
+}
+
+/* Goals list */
+.allGoals {
+  margin-top: 20px;
+}
+
+.Goal {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  width: 60%;
+  background-color: var(--primary-clr);
+  padding: 18px 10px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+}
+
+.Goal h5 {
+  color: var(--secondary-clr);
+  font-size: 22px;
+}
+
+.Goal button {
+  padding: 10px 20px;
+  background-color: var(--green);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.Goal button:active {
+  -webkit-transform: scale(0.96);
+  -ms-transform: scale(0.96);
+  transform: scale(0.96);
+}
+@media (max-width: 480px) {
+  .daily-goals-fullpage h1 {
+    font-size: 34px;
+    width: 70%;
+  }
+  .daily-goal-container input {
+    width: 70%;
+  }
+  .Goal {
+    width: 100%;
+  }
+}
+
+/* =====================
+   Bottom Navigation 
+   ====================== */
+footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 0 40px;
+  top: 94%;
+  position: relative;
+}
+.bottom h4 {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--primary-clr);
+}
+.bottom u {
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  footer {
+    justify-content: center;
+    flex-direction: column;
+    padding: 0;
+    align-items: center;
+    gap: 3px;
+    top: 93.5%;
+  }
+  .bottom h4 {
+    font-size: 10px;
+  }
+}
